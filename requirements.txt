@@ -1,0 +1,6 @@
+streamlit
+requests
+python-dotenv
+pytest
+numpy>=1.24
+opencv-python
